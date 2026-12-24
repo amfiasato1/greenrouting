@@ -10,9 +10,9 @@
  "DomesticDNSType": "DoH",
  "DomesticDNSDomain": "https://77.88.8.8/dns-query",
  "DomesticDNSIP": "77.88.8.8",
- "Geoipurl": "https://cdn.jsdelivr.net/gh/amfiasato1/greenrouting@202612211057/release/geoip.dat",
- "Geositeurl": "https://cdn.jsdelivr.net/gh/amfiasato1/greenrouting@202612211057/release/geosite.dat",
- "LastUpdated": "1797850640",
+ "Geoipurl": "https://cdn.jsdelivr.net/gh/amfiasato1/greenrouting@202612241044/release/geoip.dat",
+ "Geositeurl": "https://cdn.jsdelivr.net/gh/amfiasato1/greenrouting@202612241044/release/geosite.dat",
+ "LastUpdated": "1798109063",
  "DnsHosts": {
   "lkfl2.nalog.ru": "213.24.64.175",
   "lknpd.nalog.ru": "213.24.64.181"
